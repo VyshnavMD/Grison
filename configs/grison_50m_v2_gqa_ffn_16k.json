@@ -1,0 +1,18 @@
+{
+  "name": "grison_50m_v2_gqa_ffn_16k",
+  "architecture": "grison_v2",
+  "expected_params": 49262400,
+  "vocab_size": 16384,
+  "block_size": 512,
+  "n_layer": 10,
+  "n_head": 9,
+  "n_kv_head": 3,
+  "n_embd": 576,
+  "intermediate_size": 1792,
+  "rmsnorm_eps": 1e-5,
+  "rope_theta": 10000.0,
+  "dropout": 0.0,
+  "use_sdpa": true,
+  "swiglu_fused": true,
+  "gqa_mode": "expand"
+}
