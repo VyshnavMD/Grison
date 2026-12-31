@@ -1,4 +1,4 @@
-# Grison
+![Grison · 49.26M parameters trained from scratch on roughly two billion tokens](assets/grison.svg)
 
 **Can a 49M-parameter model learn to chat while keeping the reading skills it learned during pretraining?**
 
@@ -17,6 +17,14 @@ Download [Grison.ipynb](Grison.ipynb) and import it into Kaggle or Jupyter with 
 | **Grison-50M** | **9 / 3** | **1,792** | **49,262,400** |
 
 Sharing key and value heads frees 4,423,680 parameters. Grison uses that budget to widen the feed-forward layers. The [production configuration](configs/grison_50m_v2_gqa_ffn_16k.json) uses 10 layers, width 576, 512 tokens of context and a 16,384-token vocabulary. The [model](src/model_v2.py) implements RoPE, RMSNorm, SwiGLU and tied embeddings.
+
+## What did replay preserve?
+
+We gave the model two versions of each passage with one fact changed. To earn a point, it had to answer **both** versions correctly. We tested the same facts in plain prompts and in chat.
+
+![Raw and chat scores out of 116 pairs. Base 66 and 0. V3A without replay 30 and 70. V3B with replay 66 and 65.](assets/replay.svg)
+
+Mixing prose and raw QA back into instruction tuning brought the raw score back to **66 pairs**. The run without replay answered **five more chat pairs** correctly. This is one comparison with a single seed. [See the setup, limitations and checkpoint hashes](RESULTS.md).
 
 ## Run the tests
 
