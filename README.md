@@ -4,7 +4,7 @@
 
 Grison is a PyTorch language model trained from random initialization on roughly two billion tokens using free Kaggle GPUs. An RTX 3050 laptop with 6 GB of VRAM handles local checks. This first source release includes the architecture, training and evaluation code, a CPU notebook and regression tests.
 
-[Open the notebook](Grison.ipynb) · [V3B weights on Hugging Face](https://huggingface.co/daima0/Grison-50M-SFT-V3B) · [Run on Kaggle](https://www.kaggle.com/code/daima0/grison-50m-inside-a-small-language-model) · [Run in Colab](https://colab.research.google.com/github/VyshnavMD/Grison/blob/main/Grison.ipynb) · [Compare experiments](RESULTS.md)
+[Open the notebook](Grison.ipynb) · [Chat with Grison](https://huggingface.co/spaces/daima0/Grison-Chat) · [V3B weights on Hugging Face](https://huggingface.co/daima0/Grison-50M-SFT-V3B) · [Run on Kaggle](https://www.kaggle.com/code/daima0/grison-50m-inside-a-small-language-model) · [Run in Colab](https://colab.research.google.com/github/VyshnavMD/Grison/blob/main/Grison.ipynb) · [Compare experiments](RESULTS.md)
 
 ## Try the trained model
 
